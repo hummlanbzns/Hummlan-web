@@ -1,0 +1,149 @@
+{
+ "_meta": {
+  "batch": "14",
+  "accessed_date": "2026-11-01",
+  "method": "agent-browser (real Chromium, JS rendered). Every URL below was opened in the browser and its rendered document.body.innerText read before the claim was written. No curl, no title-only citations.",
+  "next_session_resume": "Batch 14 stopped after on-running/plantaform. Batch 15 should start at polarn-o-pyret, then prana, reformation, salt-and-stone, united-by-blue, vivobarefoot (none of these were opened in a browser yet). Re-try list unchanged for the walls: hydro-flask, lush, music-magpie, nestle (Cloudflare 'performing security verification' even in real Chromium, waited once each). The browser pass DID unblock four brands curl never could - groceries-apparel, hello-bello, nomo, on-running, plus johnson-johnson (whose home was previously a 557-byte maintenance shell to curl) - so the method is worth continuing for the remaining six. Two new findings for the owner: cariuma.com now renders as a permanently closed store, and pela.earth is fully absorbed into lomi.com with no Pela text anywhere on it.",
+  "blocked_or_skipped": [
+   "cariuma: NOT a bot wall any more - in a real browser cariuma.com redirects to /password and renders 'CARIUMA.com is currently closed. We are no longer accepting orders. If you never received your order or have a valid gift card issued by CARIUMA.com, please reply to your original order or gift card confirmation email for assistance.' The shop is shut. Flag for the dead-brand rule: check for an acquirer or rebrand before removing.",
+   "hydro-flask: www.hydroflask.com/gb/ shows the Cloudflare interstitial 'Performing security verification / This website uses a security service to protect against malicious bots'. Waited 20s and reloaded once - same challenge page, new Ray ID. No content reachable.",
+   "lush: www.lush.com shows the same Cloudflare 'Performing security verification' page. Waited once, unchanged. No content reachable.",
+   "music-magpie: musicmagpie.co.uk shows the same Cloudflare 'Performing security verification' page. Waited once, unchanged. No content reachable.",
+   "nestle: www.nestle.com shows Cloudflare's 'Just a quick security check... We're verifying the security of your connection'. Waited once, still the challenge page. No content reachable.",
+   "pela: pela.earth 301s to lomi.com (title 'Kitchen Countertop Food Recycler | Lomi'). The rendered Lomi homepage contains no occurrence of 'Pela' at all - it sells Lomi food recyclers - so there is no Pela-specific claim to cite. Empty, and the brand is now only a legacy name.",
+   "plantaform: plantaform.com renders fully in the browser but publishes no sustainability page. Nav is Indoor Gardens / Plant Packs / Accessories / Learn More / Schools / Partners plus a blog; the only environmental wording is product copy on the homepage ('Pesticide Free', 'Organic Seeds', 'Sustainable - Refill water reservoir every 3 weeks'). Nothing to cite. Empty.",
+   "polarn-o-pyret, prana, reformation, salt-and-stone, united-by-blue, vivobarefoot: NOT ATTEMPTED in this session (budget). Start here in batch 15."
+  ],
+  "notes": [
+   "johnson-johnson: jnj.com was a 557-byte 'Site Maintenance' shell to curl; in the browser it renders in full and its sustainability hub, climate page, circular page and supplier page are all real prose. The 'Our approach to nature and biodiversity' policy page renders an empty body even in the browser (title also empty) - not cited.",
+   "on-running: on.com renders; the sustainability hub is /en-us/explore/impact (found by href-grep on the rendered homepage). Its annual Impact Progress Report is a PDF and is not cited - the HTML page that links to it is.",
+   "nomo: the storefront homepage carries a 'With Rainforest Alliance Certification' block, but the inner 'Our Story' page only carries a generic Rainforest Alliance description, so the certification is NOT claimed in the source row below. Only what the inner page states is cited.",
+   "frank-and-oak: the brand relaunched (its Our Story page describes a pause and a 2026 return). It publishes no environmental target or certification at all - the single source cited is a durability/longevity statement, which is why it is marked as positioning rather than performance.",
+   "The 're-check two or three of the 27 bot-protected but correct domains' step was not reached - budget ran out at brand 12 of 19."
+  ]
+ },
+ "cariuma": [],
+ "frank-and-oak": [
+  {
+   "pillar": "circular",
+   "title": "Our Story",
+   "publisher": "Frank And Oak",
+   "url": "https://www.frankandoak.com/pages/our-story",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The brand's own 'Our Story' page says the relaunched label's focus is on 'craftsmanship, quality construction, and pieces built with longevity in mind', and that its essentials are 'crafted from natural fibers' and 'created to ... endure for years to come'. These are durability and longevity statements only: the page publishes no environmental target, no recycled or certified fibre percentage, and no certification.",
+   "is_primary": 1
+  }
+ ],
+ "groceries-apparel": [
+  {
+   "pillar": null,
+   "title": "Explore - Hardcore Sustainability",
+   "publisher": "Groceries Apparel",
+   "url": "https://groceriesapparel.com/pages/explore",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "One long brand page, cited once because it is one source. It states the line uses 'Plant and food-scrap dyes, natural fibers and no repellent finishes' against conventional clothing that 'passes through synthetic dyes and chemical finishes' and against PFAS 'forever chemicals used to make clothes repel water and stains'; that the brand gathers 'discarded fruit and vegetable scraps including carrot tops, pomegranate rinds, used coffee grounds, avocado pits, onion skins, roots, plants, and flowers' and runs a 'Zero Mile Radius' where cutting, sewing and dyeing happen under one roof; and that every piece is 'Cut, sewn and dyed under our own roof in Downtown Los Angeles'. No third-party certification, waste tonnage, recycled-content figure, supplier audit, wage data or factory certification is published anywhere on it.",
+   "is_primary": 1
+  }
+ ],
+ "hello-bello": [
+  {
+   "pillar": "supply_chain",
+   "title": "About Hello Bello - Our Promise to Parents",
+   "publisher": "Hello Bello",
+   "url": "https://www.hellobello.com/about",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "Hello Bello's About page sets out a 'Purpose' promise to 'support families today and tomorrow through responsibly sourced and thoughtfully designed products that reduce impact', and describes its products as 'thoughtfully made with cleaner, gentler ingredients that are safe for sensitive skin and dermatologist tested'. No target, percentage, sourcing standard or certification is given.",
+   "is_primary": 1
+  },
+  {
+   "pillar": "supply_chain",
+   "title": "Made in the USA",
+   "publisher": "Hello Bello",
+   "url": "https://www.hellobello.com/made-in-the-usa",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The 'Made in the USA' page states the brand is 'Proudly produced in Texas', that its Texas facility 'creates jobs for real families' and that each diaper 'passes through more than 50 quality assurance tests before it reaches your baby'. This is a production-location and quality claim; it names no labour audit, wage data or supplier standard.",
+   "is_primary": 0
+  },
+  {
+   "pillar": "pollution",
+   "title": "The Hello Bello Diaper Difference",
+   "publisher": "Hello Bello",
+   "url": "https://www.hellobello.com/diaper-difference",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The 'Diaper Difference' page lists 'No Bad Stuff' and 'Supports Happy Skin' among its product claims and repeats that products are 'thoughtfully made with cleaner, gentler ingredients that are safe for sensitive skin and dermatologist tested without compromising performance'. No ingredient list, restricted-substance policy or third-party certification is published on the page.",
+   "is_primary": 0
+  }
+ ],
+ "johnson-johnson": [
+  {
+   "pillar": "climate",
+   "title": "Decarbonizing our operations and value chain",
+   "publisher": "Johnson & Johnson",
+   "url": "https://www.jnj.com/our-societal-impact/environmental-sustainability/decarbonizing-our-operations-and-value-chain",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "J&J's own climate page says its near-term goals 'have been validated by the Science Based Targets initiative (SBTi)': reduce absolute Scope 1 and 2 GHG emissions 44% by 2030 from a 2021 base year, and have 80% of suppliers by emissions covering purchased goods and services and upstream transport set science-based targets by 2028. It states a longer-term ambition of net zero by 2045, and that in 2025 it matched 100% of annual electricity consumption with onsite and offsite renewables.",
+   "is_primary": 1
+  },
+  {
+   "pillar": "circular",
+   "title": "Advancing circular solutions in our product portfolio and operations",
+   "publisher": "Johnson & Johnson",
+   "url": "https://www.jnj.com/our-societal-impact/environmental-sustainability/advancing-circular-solutions-in-our-product-portfolio-and-operations",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The circular solutions page describes replacing plastic trays in the secondary packaging of many immunology self-injectable device lines with fibre-based trays that can go into 'regular cardboard recycling waste streams', a hospital take-back programme for recycling metal and plastic components from select single-use medical devices in EMEA, New Zealand, Australia and the US, and the Safe Returns device return scheme with a disassembly machine in Switzerland. No recycled-content percentage or waste tonnage is given.",
+   "is_primary": 0
+  },
+  {
+   "pillar": "supply_chain",
+   "title": "Responsible supply base",
+   "publisher": "Johnson & Johnson",
+   "url": "https://www.jnj.com/suppliers/responsible-supply-base",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The responsible supply base page says J&J works with 'suppliers that not only provide high quality products and services but also share our commitment to social, economic and environmental responsibilities as outlined in our Responsibility Standards for Suppliers', and names supplier sustainability, supplier inclusion and supplier quality as its three levers. The standards themselves are referenced but not reproduced on the page.",
+   "is_primary": 0
+  },
+  {
+   "pillar": "climate",
+   "title": "Environmental sustainability",
+   "publisher": "Johnson & Johnson",
+   "url": "https://www.jnj.com/our-societal-impact/environmental-sustainability",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "J&J's environmental sustainability hub says the company is 'taking action to improve the environmental footprint of our operations, our value chain and our product portfolio', and names three strategic priorities: decarbonizing operations and the value chain, advancing circular solutions, and partnering for climate-resilient healthcare systems. It is a framing page with no figures of its own.",
+   "is_primary": 0
+  }
+ ],
+ "nomo": [
+  {
+   "pillar": "supply_chain",
+   "title": "Our Story",
+   "publisher": "NOMO Chocolate",
+   "url": "https://nomochoc.com/pages/our-story",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "NOMO's 'Our Story' page says 'Every NOMO product is completely plant-powered and free from dairy, gluten, egg and nuts' and that the range is 'Made in our factory in Norfolk'. It also carries a 'Supporting People and Planet' section describing the Rainforest Alliance's work on farmer livelihoods and biodiversity, but the page does not state that NOMO itself holds that certification and publishes no cocoa-sourcing volume or supplier list.",
+   "is_primary": 1
+  }
+ ],
+ "on-running": [
+  {
+   "pillar": "climate",
+   "title": "Impact at On - 2030 impact roadmap",
+   "publisher": "On",
+   "url": "https://www.on.com/en-us/explore/impact",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "On's Impact page commits to 'drive down our portfolio emission intensity by 51.6% per average product by 2030, compared to 2023', and names CleanCloud (turning captured carbon emissions into midsole foam) and LightSpray production as the technologies meant to deliver it. The same page states On holds living-wage payments at its assembly factories (Tier 1 suppliers) in line with its Supplier Code of Conduct, and targets at least 95% of product volume from its highest-rated (A/B) Tier 1 and Strategic Tier 2 suppliers by 2030 under the On PATH Forward Guidebook; circular materials are governed by its Preferred Materials Guidelines alongside the Cyclon and CarryOn services. The underlying figures sit in a PDF Impact Progress Report that is linked, not reproduced.",
+   "is_primary": 1
+  }
+ ],
+ "pela": []
+}
