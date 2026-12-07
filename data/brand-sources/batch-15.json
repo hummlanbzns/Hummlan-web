@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "batch": "15",
+    "accessed_date": "2026-11-02",
+    "method": "agent-browser (real Chromium, JS rendered). Every URL below was opened in the browser and its rendered document.body.innerText read before the claim was written. No curl, no title-only citations.",
+    "next_session_resume": "Batch 15 completed polarn-o-pyret (4 sources) and prana (3 group-level sources via Columbia Sportswear Company) and then hit the session budget. NOT ATTEMPTED and still to do, in this order: salt-and-stone (about page /pages/about loads in the browser, text not yet read), united-by-blue, vivobarefoot, then the two confirmations plantaform and pela. reformation was attempted and is a settled Cloudflare wall (see blocked list). Settled walls not to re-open: hydro-flask, lush, music-magpie, nestle, reformation. polarn-o-pyret note for the next session: polarnopyret.com is a market-selector shell and /en-gb/ 404s; the working storefront reached in the browser is https://www.polarnopyret.se/ with its sustainability hub at /hallbarhet (sub-pages /hallbarhet/planet, /hallbarhet/product, /hallbarhet/people, /hallbarhet/rapporter-och-policys). The content is Swedish and the quotes below are the rendered Swedish wording.",
+    "blocked_or_skipped": [
+      "reformation: www.thereformation.com serves the Cloudflare interstitial 'Just a moment... / Performing security verification / This website uses a security service to protect against malicious bots' on the homepage and on /pages/sustainability. Waited 22s on the first load, reloaded once (new Ray ID a6669cbd285b5174) and waited a further ~40s: same interstitial, no content. Treated as a settled wall like hydro-flask/lush/music-magpie/nestle. No Reformation source in this batch.",
+      "polarn-o-pyret: polarnopyret.com itself is only a market selector - the bare domain redirects to /en/markets?returnUrl=/ and every locale path tried (/en-gb/, /en/eu) either 404s or bounces back to the selector. Solved by going to the Swedish storefront polarnopyret.se directly, which renders in full.",
+      "prana: prana.com is a hard Cloudflare firewall block, not an interstitial - 'Sorry, you have been blocked / You are unable to access prana.com'. No locale or path gets past it, so prAna was sourced through its parent group Columbia Sportswear Company (prAna is one of CSC's four brands, listed on CSC's own /careers/our-brands/prana-careers page). Every prana row below is group-level and says so in its supports text.",
+      "salt-and-stone, united-by-blue, vivobarefoot, plantaform, pela: NOT ATTEMPTED in this session (budget ran out after prana). Start batch 16 at salt-and-stone."
+    ],
+    "notes": [
+      "polarn-o-pyret: the citations are on the Swedish-language storefront. The Swedish quotes are reproduced as rendered and the claim is described in English in the supports text.",
+      "polarn-o-pyret: the brand's 2024/2025 sustainability report is linked as a PDF from /hallbarhet and is NOT cited - only the HTML pages that link to it are, per the same rule used in batch 14.",
+      "prana: all three rows are Columbia Sportswear Company group-level pages. The supports text on each row states that the figures are the group's and not prAna-specific, because prana.com is unreachable.",
+      "The 're-check two or three of the 27 bot-protected but correct domains' step was again not reached - budget ran out at brand 2 of 8."
+    ]
+  },
+  "polarn-o-pyret": [
+    {
+      "pillar": null,
+      "title": "Hållbarhet - Vi har tänkt hållbart ända från starten 1976",
+      "publisher": "Polarn O. Pyret",
+      "url": "https://www.polarnopyret.se/hallbarhet",
+      "source_type": "company_report",
+      "published_date": null,
+      "supports": "The brand's sustainability hub states that Polarn O. Pyret was founded in 1976 with the vision of making clothes that let children be children, and that every garment is 'omsorgsfullt utformat för att bli en långvarig favorit' - carefully designed to become a long-lasting favourite, washed and worn again and again and then passed from one child to the next. It sets an explicit target that 'varje plagg ska kunna användas av minst tre barn' (every garment should be usable by at least three children), says sustainability is integrated into its business strategy and product development with the focus on product quality and safety, and says its sustainability strategy is supported by 'tydliga mål och aktiviteter som regelbundet följs upp av vår ledningsgrupp' (clear targets and activities regularly followed up by its management team). The work is organised around three focus areas - People, Planet and Product - and the page links the 'PO.P Sustainability Report 2024/2025'. No numeric target, baseline year or emission figure is given on this page.",
+      "is_primary": 1
+    },
+    {
+      "pillar": "climate",
+      "title": "Planet",
+      "publisher": "Polarn O. Pyret",
+      "url": "https://www.polarnopyret.se/hallbarhet/planet",
+      "source_type": "company_report",
+      "published_date": null,
+      "supports": "The Planet page states that PO.P works to reduce the environmental impact of its products and says it is 'arbetar kontinuerligt för att minska utsläppen av växthusgaser i hela vår värdekedja' - continuously working to cut greenhouse-gas emissions across its whole value chain - by using resources more efficiently, developing circular services and 'öka användningen av förnybar energi i vår egen verksamhet och hos våra leverantörer' (increasing the use of renewable energy in its own operations and at its suppliers). It says durable garments that can be used a long time are a key part of this and that it wants to reduce material consumption and the volume of clothing that becomes waste. On materials it says 'Vi prioriterar ekologisk bomull, odlad utan syntetiska bekämpningsmedel eller konstgödsel' (it prioritises organic cotton grown without synthetic pesticides or artificial fertiliser) and that where synthetic fibres are needed for strength, insulation or stretch it chooses recycled polyester, polyamide and elastane in preference to virgin material. No percentage, baseline or reduction target is published on this page.",
+      "is_primary": 1
+    },
+    {
+      "pillar": "pollution",
+      "title": "Product",
+      "publisher": "Polarn O. Pyret",
+      "url": "https://www.polarnopyret.se/hallbarhet/product",
+      "source_type": "company_report",
+      "published_date": null,
+      "supports": "The Product page states that all clothing production requires chemicals, for dyeing and printing, and that PO.P has worked for many years from a list of chemical restrictions, always quality-assuring products from an environmental and health perspective. It says the goal is to work proactively on chemicals and that 'i många fall går steget längre än vad lagstiftningen kräver' (in many cases goes further than legislation requires): outerwear is impregnated with 'BIONIC-FINISH® ECO, en PFAS-fri teknik' (a PFAS-free technology), and choosing GOTS-certified cotton guarantees that only the mildest chemicals on the market have been used. Chemical requirements are checked through 'stickprovskontroller utförda av tredjepartslaboratorier' (spot checks by third-party laboratories), both during production and on garments taken directly from stores. It says PO.P has been a member of Kemikaliegruppen, run by Swerea IVF with over 100 members, since 2006, and publishes a chemical restrictions list ('kemikaliestopplista') that all suppliers are obliged to follow and which is updated for new legal requirements every year. No audit count or restricted-substance-list size is given.",
+      "is_primary": 1
+    },
+    {
+      "pillar": "supply_chain",
+      "title": "People",
+      "publisher": "Polarn O. Pyret",
+      "url": "https://www.polarnopyret.se/hallbarhet/people",
+      "source_type": "company_report",
+      "published_date": null,
+      "supports": "The People page states that PO.P works to respect human rights and contribute to better working conditions both in its own operations and 'genom hela leverantörskedjan' (throughout the supplier chain). It says long-term cooperation and open dialogue with suppliers is the key to real and lasting improvement, and that where problems are found it draws up action plans with the supplier and offers training and support. The stated ambition is that 'samtliga direktleverantörer, oavsett var i världen de finns, ska genomgå en oberoende social revision' (all direct suppliers, wherever in the world they are, should undergo an independent social audit), with an internal audit team following up the results, a review of supplier performance before each season, and specific development plans per supplier. The page links a Human Rights Policy. No factory count, audit body name or published supplier list is given, and no wage data is published.",
+      "is_primary": 1
+    }
+  ],
+  "prana": [
+    {
+      "pillar": "climate",
+      "title": "Corporate Responsibility - Impact Report",
+      "publisher": "Columbia Sportswear Company (parent group of prAna)",
+      "url": "https://www.columbiasportswearcompany.com/corporate-responsibility/impact",
+      "source_type": "company_report",
+      "published_date": null,
+      "supports": "GROUP-LEVEL, not prAna-specific: prAna is one of Columbia Sportswear Company's brands (listed on CSC's own /careers/our-brands/prana-careers page) and prana.com is behind a hard Cloudflare block, so this is the parent group's own reporting. The 2025 highlights page states that CSC 'received limited assurance on our 2025 Scopes 1 and 2 emissions inventory'; that '100% renewable energy was allocated for CSC's Taipei office, with approximately 91 RECs retired to cover the office's 2025 electricity consumption'; and that the company 'celebrated 10 years of partnership with the Energy Trust of Oregon and achieved a 5% absolute electricity-consumption reduction in 2025 compared to 2022 operations at its Oregon headquarters and distribution center'. It also lists 5,300 Mountain Hardwear products repaired through the in-house 'Repair Over Replace' programme and links the 2025 Impact Report plus historic reports from 2015 onward. No group-wide Scope 3 figure or absolute emissions total appears on this page.",
+      "is_primary": 1
+    },
+    {
+      "pillar": "pollution",
+      "title": "Corporate Responsibility - Responsible Practices",
+      "publisher": "Columbia Sportswear Company (parent group of prAna)",
+      "url": "https://www.columbiasportswearcompany.com/corporate-responsibility/responsible-practices",
+      "source_type": "company_report",
+      "published_date": null,
+      "supports": "GROUP-LEVEL, not prAna-specific (prAna is a Columbia Sportswear Company brand; prana.com is Cloudflare-blocked). The page states that CSC's 'Supply Chain Transparency Map provides visibility to where products made by Columbia Sportswear Company brands are produced' using the OSH tool, and that the group promotes responsible manufacturing 'by selecting vendors that have demonstrated commitments to continuously improve their Social Responsibility, Environmental and Product Compliance metrics'. It describes industry collaboration on shared standards and shared tools to 'reduce costs and improve implementation of social, environmental, and compliance programs'. It publishes position statements on Climate Change, Animal-Derived Materials, Natural Down & Feather, Uzbekistan and Turkmenistan Cotton, Per- and Poly Fluoroalkyl Substances (PFAS) and Conflict Minerals. No chemical-testing result, restricted-substances list size or factory audit count is given on this page.",
+      "is_primary": 1
+    },
+    {
+      "pillar": "circular",
+      "title": "Corporate Responsibility - Sustaining Places",
+      "publisher": "Columbia Sportswear Company (parent group of prAna)",
+      "url": "https://www.columbiasportswearcompany.com/corporate-responsibility/sustaining-places",
+      "source_type": "company_report",
+      "published_date": null,
+      "supports": "GROUP-LEVEL, not prAna-specific (prAna is a Columbia Sportswear Company brand; prana.com is Cloudflare-blocked). The page sets out four priorities: 'Making resources last longer through recycling & closed loop practices' - recapturing and reusing finite resources 'to contribute to a circular system'; adoption of green chemistry to reduce the risk hazardous chemicals pose to workers, consumers and the environment; improving water sustainability 'by buying materials that are dyed without water, following strict usage regulations in our mills, and investing in clean water for communities where we manufacture'; and powering the business and products with clean energy in owned facilities and in the supply chain. It names the ReThreads programme, which it says takes 'a holistic, life cycle approach' to extending product life and keeping products out of landfill, and the Planet Water Foundation partnership. No recycled-content percentage or collection tonnage is published on this page.",
+      "is_primary": 1
+    }
+  ],
+  "reformation": []
+}
