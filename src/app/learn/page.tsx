@@ -41,7 +41,7 @@ export default function LearnPage() {
 
           <section className="mb-16">
             <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3"><GraduationCap className="w-6 h-6 text-orange-600" />HSS Pillar Guides</h2>
-            <p className="text-gray-600 mb-6 max-w-2xl">Deep dives into each of the five pillars of the Hummlan Sustainability Score.</p>
+            <p className="text-gray-600 mb-6 max-w-2xl">Deep dives into each of the five pillars of the Hummlan Sustainability Score. The badges show each pillar&rsquo;s weight &mdash; 20/20/15/20/15, normalised in the HSS formula so the five pillars add up to 100% of the score.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {pillars.map(p => {
                 const Icon = p.icon;

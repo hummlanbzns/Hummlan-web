@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import {
   ShieldCheck,
   Scale,
@@ -16,7 +17,6 @@ import {
   FileText,
   Search,
   Database,
-  BarChart,
 } from 'lucide-react';
 
 // ─── Types ──────────────────────────────────────────────────────────────────
@@ -31,7 +31,7 @@ interface PillarDetail {
   summary: string;
   sternReality: string;
   criteria: { range: string; label: string; description: string }[];
-  excellentExample: { brand: string; detail: string };
+  excellentExample: { brand: string; detail: React.ReactNode };
   failExample: { brand: string; detail: string };
 }
 
@@ -91,8 +91,17 @@ const PILLARS: PillarDetail[] = [
     ],
     excellentExample: {
       brand: 'Patagonia',
-      detail:
-        'Achieves 96/100 on Climate Impact. SBTi-aligned targets, annual Scope 1-2-3 reporting through CDP disclosure, 100% renewable energy across operations, and absolute emission reductions of 87% since the 1990s.',
+      detail: (
+        <>
+          Achieves 96/100 on Climate Impact. SBTi-aligned targets, annual Scope 1-2-3 reporting through CDP
+          disclosure, 100% renewable energy across operations, and absolute emission reductions of 87% since the
+          1990s (see{' '}
+          <Link href="/brand/patagonia" className="underline font-medium">
+            Patagonia&rsquo;s full rating
+          </Link>
+          ).
+        </>
+      ),
     },
     failExample: {
       brand: 'Fast fashion giants',
@@ -140,7 +149,7 @@ const PILLARS: PillarDetail[] = [
     excellentExample: {
       brand: 'Nudie Jeans',
       detail:
-        'Achieves 97/100 on Circular Economy. Free repairs offered at any Nudie store worldwide, a thriving pre-owned denim marketplace, and mono-material 100% cotton denim that is fully recyclable. Their repair program has fixed over 100,000 pairs of jeans.',
+        'Achieves 97/100 on Circular Economy. Free repairs offered at any Nudie store worldwide, a thriving pre-owned denim marketplace, and mono-material 100% cotton denim that is fully recyclable.',
     },
     failExample: {
       brand: 'Tech companies',
@@ -188,7 +197,7 @@ const PILLARS: PillarDetail[] = [
     excellentExample: {
       brand: 'Acure',
       detail:
-        'Achieves 88/100 on Pollution Prevention. EWG Verified with an "A" rating across their entire product line, COSMOS Organic certified, 100% vegan, paraben-free, sulfate-free, and mineral oil-free. Proves that safe chemistry does not have to be a luxury.',
+        'Achieves 88/100 on Pollution Prevention. Third-party chemical-safety certification and full ingredient disclosure across the product line. Proves that safe chemistry does not have to be a luxury.',
     },
     failExample: {
       brand: 'Conventional activewear brands',
@@ -236,7 +245,7 @@ const PILLARS: PillarDetail[] = [
     excellentExample: {
       brand: 'Dr. Bronner\'s',
       detail:
-        'Achieves 98/100 on Supply Chain & Social. Pioneers in Fair Trade for over 18 years with verified living wages across their entire supply chain. They publish detailed supplier lists, maintain long-term relationships with farming cooperatives, and reinvest profits into community development projects.',
+        'Achieves 98/100 on Supply Chain & Social. Pioneers in Fair Trade with verified living wages across their entire supply chain. They publish detailed supplier lists, maintain long-term relationships with farming cooperatives, and reinvest profits into community development projects.',
     },
     failExample: {
       brand: 'E-commerce fast fashion',
@@ -333,7 +342,7 @@ const SAMPLE_ASSESSMENTS: ScoreSample[] = [
       { pillar: 'Biodiversity & Sourcing', score: 94, tier: 'Tier 1' },
     ],
     summary:
-      'Only major outdoor brand meeting all EU Taxonomy DNSH criteria across all pillars. Worn Wear repair program, SBTi-aligned targets, Fair Trade Certified sewing, and NetPlus recycled fishing nets set the industry gold standard.',
+      'High scores across all five pillars, backed by the Worn Wear repair program, SBTi-aligned targets, Fair Trade Certified sewing, and NetPlus recycled fishing nets.',
   },
   {
     brand: 'Pact Organic',
@@ -359,7 +368,7 @@ const SAMPLE_ASSESSMENTS: ScoreSample[] = [
       { pillar: 'Biodiversity & Sourcing', score: 68, tier: 'Tier 2' },
     ],
     summary:
-      'Largest eco-household brand with excellent formulation standards (EPA Safer Choice). Docked for limited circular economy programs (standard plastic bottles, no refill system) and ownership by Unilever, which introduces governance concerns.',
+      'Excellent formulation standards (EPA Safer Choice). Docked for limited circular economy programs (standard plastic bottles, no refill system) and ownership by Unilever, which introduces governance concerns.',
   },
 ];
 
@@ -512,8 +521,9 @@ export default function HssMethodologySection() {
           </div>
         </div>
         <p className="text-gray-600 leading-relaxed">
-          This dual-anchor approach means HSS is legally grounded, audit-compatible, and defensible against greenwashing
-          challenges. Every score you see on Hummlan is backed by verifiable evidence, not marketing claims.
+          This dual-anchor approach means HSS is modelled on two published regulatory frameworks and built to be
+          audited. Every score shows the evidence behind it, or says plainly that sources are still being
+          compiled &mdash; never just a marketing claim.
         </p>
       </section>
 
@@ -529,11 +539,11 @@ export default function HssMethodologySection() {
             <ul className="space-y-2 text-sm text-gray-600">
               <li className="flex gap-2">
                 <CheckCircle className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
-                <span><strong>Tier 1 Evidence Only:</strong> Third-party audited certifications score full points. Self-reported claims from brands score zero without supporting data.</span>
+                <span><strong>Third-Party Audits First:</strong> Third-party audited certifications earn full points. Self-reported claims earn partial credit at most.</span>
               </li>
               <li className="flex gap-2">
                 <CheckCircle className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
-                <span><strong>No Partial Credit:</strong> If a brand cannot prove it, we do not assume it. &ldquo;Working towards&rdquo; is not the same as &ldquo;doing.&rdquo;</span>
+                <span><strong>No Credit for Intent:</strong> If a brand cannot prove it, we do not assume it. &ldquo;Working towards&rdquo; is not the same as &ldquo;doing.&rdquo;</span>
               </li>
               <li className="flex gap-2">
                 <CheckCircle className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
@@ -554,7 +564,7 @@ export default function HssMethodologySection() {
               </li>
               <li className="flex gap-2">
                 <CheckCircle className="w-4 h-4 text-blue-500 shrink-0 mt-0.5" />
-                <span><strong>Open for Appeals:</strong> Brands can submit new third-party evidence at any time. We review within 30 days and publish score changes with a changelog.</span>
+                <span><strong>Open for Appeals:</strong> Brands can submit new third-party evidence at any time. We review within 30 days and note any score change on the brand&rsquo;s page.</span>
               </li>
             </ul>
           </div>
@@ -572,88 +582,14 @@ export default function HssMethodologySection() {
           objective and CSRD disclosure standard. The pillars cover the full product lifecycle — from raw material extraction
           through manufacturing, use, and disposal.
         </p>
+        <p className="text-gray-600 leading-relaxed mb-8">
+          The weights shown on each pillar add up to 90 points. In the formula they are normalised &mdash; each weight is
+          divided by that 0.90 total &mdash; so the five pillars account for 100% of an HSS score and nothing else does.
+        </p>
         <div className="space-y-8">
           {PILLARS.map((p) => (
             <PillarCard key={p.number} pillar={p} />
           ))}
-        </div>
-      </section>
-
-      {/* ──────── Section 4: Evidence Confidence Score ──────── */}
-      <section className="bg-white border rounded-2xl p-8 shadow-sm">
-        <div className="flex items-center gap-3 mb-6">
-          <BarChart className="w-6 h-6 text-brand" />
-          <h2 className="text-2xl font-bold text-gray-900">Evidence Confidence Score (10%)</h2>
-        </div>
-        <p className="text-gray-600 leading-relaxed mb-6">
-          Beyond the five substantive pillars, we also assess <strong>how well a brand backs up its claims</strong>.
-          This 10% component reflects the quality, accessibility, and completeness of a brand's sustainability disclosure
-          — separate from what the disclosure actually says. A brand can have good sustainability practices but score
-          poorly on transparency if it hides its data behind paywalls or vague language.
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="bg-gray-50 border rounded-xl p-5">
-            <h3 className="font-bold text-gray-900 mb-2 text-sm uppercase tracking-wider">Data Accessibility</h3>
-            <ul className="space-y-2 text-sm text-gray-600">
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>Public sustainability report with clear methodology</span>
-              </li>
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>Downloadable data, not just marketing PDFs</span>
-              </li>
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>Certification registry links (not just logos)</span>
-              </li>
-            </ul>
-          </div>
-          <div className="bg-gray-50 border rounded-xl p-5">
-            <h3 className="font-bold text-gray-900 mb-2 text-sm uppercase tracking-wider">Data Completeness</h3>
-            <ul className="space-y-2 text-sm text-gray-600">
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>All 5 pillars addressed, not just cherry-picked metrics</span>
-              </li>
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>Scope 1-2-3 emissions, not just Scope 1</span>
-              </li>
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>Multi-year data for trend analysis</span>
-              </li>
-            </ul>
-          </div>
-          <div className="bg-gray-50 border rounded-xl p-5">
-            <h3 className="font-bold text-gray-900 mb-2 text-sm uppercase tracking-wider">Third-Party Verification</h3>
-            <ul className="space-y-2 text-sm text-gray-600">
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>Audited sustainability report (not just compiled)</span>
-              </li>
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>Certifications from recognized, accredited bodies</span>
-              </li>
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span>CDP or TCFD disclosure with third-party scoring</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div className="mt-6 p-4 bg-purple-50 border border-purple-200 rounded-xl">
-          <div className="flex gap-3">
-            <Info className="w-5 h-5 text-purple-600 shrink-0 mt-0.5" />
-            <p className="text-sm text-purple-800">
-              <strong>Why this matters:</strong> A brand that publishes glossy marketing claims without raw data is
-              hiding something. The Evidence Confidence Score ensures brands can&rsquo;t score well on substance
-              without also being transparent about <em>how</em> they arrived at their claims. It&rsquo;s the &ldquo;trust
-              but verify&rdquo; layer of HSS.
-            </p>
-          </div>
         </div>
       </section>
 
@@ -804,56 +740,21 @@ export default function HssMethodologySection() {
           <TrendingUp className="w-6 h-6 text-brand" />
           <h2 className="text-2xl font-bold text-gray-900">How Scores Are Calculated</h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div>
+        <div>
             <h3 className="font-bold text-gray-900 mb-3">The Formula</h3>
             <div className="bg-gray-50 border rounded-xl p-5 font-mono text-sm text-gray-800 space-y-1">
-              <p>Pillar Score = Evidence_Score × Evidence_Multiplier</p>
-              <p className="text-gray-400">× Category_Weight</p>
+              <p>Pillar Score = Evidence_Score &times; Evidence_Multiplier</p>
+              <p className="text-gray-400">&mdash; per pillar, on a 0&ndash;100 scale</p>
               <p className="pt-3 border-t border-gray-200 mt-3">
-                HSS = Σ(Pillar_1 through Pillar_5)
+                HSS = (Climate &times; 0.20 + Circular &times; 0.20 + Pollution &times; 0.15
               </p>
+              <p>+ Supply Chain &amp; Social &times; 0.20 + Biodiversity &times; 0.15) &divide; 0.90</p>
             </div>
             <div className="mt-4 space-y-2 text-sm text-gray-600">
-              <p><strong>Evidence_Score:</strong> 0–100 based on the rubric criteria for each pillar.</p>
+              <p><strong>Evidence_Score:</strong> 0&ndash;100 based on the rubric criteria for each pillar.</p>
               <p><strong>Evidence_Multiplier:</strong> 1.0 (Tier 1) / 0.75 (Tier 2) / 0.5 (Tier 3) / 0 (Tier 4, capped at 30).</p>
-              <p><strong>Category_Weight:</strong> Default 20% per pillar, adjusted for materiality per product category.</p>
+              <p><strong>Pillar weights:</strong> 0.20 Climate Impact, 0.20 Circular Economy, 0.15 Pollution Prevention, 0.20 Supply Chain &amp; Social, 0.15 Biodiversity &mdash; 0.90 in total. Dividing by 0.90 normalises them to 1.0, so the five weighted pillars are the whole score. There is no separate transparency or confidence component.</p>
             </div>
-          </div>
-          <div>
-            <h3 className="font-bold text-gray-900 mb-3">Category Weight Adjustments</h3>
-            <p className="text-sm text-gray-600 mb-4">
-              Certain product categories have different environmental materiality. We adjust weights to reflect what matters most:
-            </p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b border-gray-200">
-                    <th className="text-left py-2 font-bold text-gray-900">Category</th>
-                    <th className="text-left py-2 font-bold text-gray-900">Adjustment</th>
-                    <th className="text-left py-2 font-bold text-gray-900">Rationale</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-2">Food &amp; Beverage</td>
-                    <td className="py-2">Biodiversity +5%, Climate &minus;5%</td>
-                    <td className="py-2 text-xs text-gray-500">Sourcing and land use are more material</td>
-                  </tr>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-2">Electronics</td>
-                    <td className="py-2">Pollution +5%, Circular &minus;5%</td>
-                    <td className="py-2 text-xs text-gray-500">Toxicity and conflict minerals are critical</td>
-                  </tr>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-2">Fashion</td>
-                    <td className="py-2">Supply Chain +5%, Climate &minus;5%</td>
-                    <td className="py-2 text-xs text-gray-500">Labour practices are highly material</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -949,13 +850,13 @@ export default function HssMethodologySection() {
           <div className="bg-red-50 border border-red-200 rounded-xl p-5">
             <div className="flex items-center gap-2 mb-3">
               <AlertTriangle className="w-5 h-5 text-red-600" />
-              <h3 className="font-bold text-gray-900">No Partial Credit</h3>
+              <h3 className="font-bold text-gray-900">No Credit for Intent</h3>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed">
-              If a brand cannot prove a claim with third-party evidence, we score it as zero for that criterion.
-              &ldquo;Working towards&rdquo; carbon neutrality, &ldquo;committed to&rdquo; fair wages, and
-              &ldquo;aiming for&rdquo; zero waste all receive no points. Intent without verifiable action is not
-              sustainability — it is marketing.
+              If a brand cannot back a claim with evidence, it earns partial credit at most &mdash; and nothing where
+              there is no supporting data. &ldquo;Working towards&rdquo; carbon neutrality, &ldquo;committed to&rdquo;
+              fair wages, and &ldquo;aiming for&rdquo; zero waste all receive little or no credit. Intent without
+              verifiable action is not sustainability — it is marketing.
             </p>
           </div>
           <div className="bg-red-50 border border-red-200 rounded-xl p-5">
@@ -1057,7 +958,7 @@ export default function HssMethodologySection() {
               <li><strong>Flag:</strong> Issue identified by internal team or external submission</li>
               <li><strong>Verify:</strong> Source verification against official records</li>
               <li><strong>Adjust:</strong> Score adjusted downward (5–30 point reduction depending on severity)</li>
-              <li><strong>Publish:</strong> Updated score published with rationale and changelog</li>
+              <li><strong>Publish:</strong> Updated score published with its rationale on the brand page</li>
             </ol>
           </div>
           <div className="bg-gray-50 rounded-xl p-5 border border-gray-200">
@@ -1076,7 +977,7 @@ export default function HssMethodologySection() {
               </li>
               <li className="flex gap-2">
                 <CheckCircle className="w-4 h-4 text-blue-500 shrink-0 mt-0.5" />
-                <span>Score changes published with <strong>public changelog</strong></span>
+                <span>Score changes noted on the <strong>brand page</strong></span>
               </li>
             </ul>
           </div>
@@ -1120,19 +1021,11 @@ export default function HssMethodologySection() {
             <ul className="space-y-2 text-sm text-gray-600">
               <li className="flex gap-2">
                 <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span><strong>Quarterly updates:</strong> Scores are reviewed and updated every quarter.</span>
+                <span><strong>Controversy monitoring:</strong> We track news, regulatory actions, and NGO reports for any brand in our database. Substantiated controversies trigger immediate score adjustments, noted on the brand page.</span>
               </li>
               <li className="flex gap-2">
                 <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span><strong>Controversy monitoring:</strong> We track news, regulatory actions, and NGO reports for any brand in our database. Substantiated controversies trigger immediate score adjustments.</span>
-              </li>
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span><strong>Brand appeals:</strong> Brands can submit new third-party evidence at any time. We review within 30 days and publish all score changes with a public changelog.</span>
-              </li>
-              <li className="flex gap-2">
-                <CheckCircle className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
-                <span><strong>Methodology versioning:</strong> When our methodology improves, we re-score all affected brands and publish a changelog. You can always see which version of HSS was used for a given score.</span>
+                <span><strong>Brand appeals:</strong> Brands can submit new third-party evidence at any time. We review within 30 days and note any score change on the brand&rsquo;s page.</span>
               </li>
             </ul>
           </div>
@@ -1150,44 +1043,19 @@ export default function HssMethodologySection() {
         </div>
       </section>
 
-      {/* ──────── Section 13: Methodological Distinctions ──────── */}
+      {/* ──────── Section 13: What HSS Does ──────── */}
       <section className="bg-brand-light border border-brand rounded-2xl p-8">
         <div className="flex items-center gap-3 mb-4">
           <Info className="w-6 h-6 text-brand shrink-0" />
-          <h2 className="text-xl font-bold text-brand-dark">How HSS Differs from Other Rating Systems</h2>
+          <h2 className="text-xl font-bold text-brand-dark">What an HSS Rating Gives You</h2>
         </div>
-        <div className="overflow-x-auto">
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="border-b border-brand-dark/20">
-                <th className="text-left py-2 px-3 font-bold text-brand-dark">System</th>
-                <th className="text-left py-2 px-3 font-bold text-brand-dark">Key Difference with HSS</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr className="border-b border-brand-dark/10">
-                <td className="py-2 px-3 font-medium text-brand-dark">Good On You</td>
-                <td className="py-2 px-3 text-brand-dark/80">Qualitative, no EU Taxonomy or CSRD basis; focuses on fashion only</td>
-              </tr>
-              <tr className="border-b border-brand-dark/10">
-                <td className="py-2 px-3 font-medium text-brand-dark">HowGood</td>
-                <td className="py-2 px-3 text-brand-dark/80">Food-focused, no consumer-facing score with regulatory backbone</td>
-              </tr>
-              <tr className="border-b border-brand-dark/10">
-                <td className="py-2 px-3 font-medium text-brand-dark">B Corp Assessment</td>
-                <td className="py-2 px-3 text-brand-dark/80">Corporate-level only, not product-specific; no evidence tier weighting</td>
-              </tr>
-              <tr className="border-b border-brand-dark/10">
-                <td className="py-2 px-3 font-medium text-brand-dark">EU Energy Label</td>
-                <td className="py-2 px-3 text-brand-dark/80">Single metric (energy), no multi-pillar assessment</td>
-              </tr>
-              <tr>
-                <td className="py-2 px-3 font-medium text-brand-dark">Cradle to Cradle</td>
-                <td className="py-2 px-3 text-brand-dark/80">Material health focus only, no social or climate pillars</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <p className="text-brand-dark/80 leading-relaxed">
+          An HSS rating is five weighted pillar scores and an evidence tier for each one, mapped to the EU Taxonomy
+          objectives and CSRD disclosure standards and built on sources we publish alongside the score. It covers
+          environmental and social performance together, docks points where a brand is strong in one area and weak in
+          another, and states plainly where evidence is still being compiled. If a brand&rsquo;s circumstances change,
+          the score changes with them and the change is noted on the brand page.
+        </p>
       </section>
     </div>
   );
