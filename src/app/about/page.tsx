@@ -41,7 +41,7 @@ export default function AboutPage() {
               <Link href="/csrd" className="border rounded-xl p-5 hover:border-brand transition-colors bg-gray-50">
                 <p className="text-xs font-bold uppercase tracking-widest text-brand mb-2">Guide</p>
                 <h3 className="font-bold text-gray-900 mb-2">CSRD Explained</h3>
-                <p className="text-sm text-gray-600">How disclosure quality and evidence confidence affect ratings.</p>
+                <p className="text-sm text-gray-600">How disclosure quality affects what we can verify for a rating.</p>
               </Link>
             </div>
           </section>
@@ -55,11 +55,11 @@ export default function AboutPage() {
               <ul className="space-y-4 text-gray-600">
                 <li className="flex gap-3">
                   <CheckCircle className="w-5 h-5 text-red-500 shrink-0 mt-0.5" />
-                  <span><strong>Tier 1 Evidence Only:</strong> We only give points for third-party audited certifications. Self-reported claims from brands score zero.</span>
+                  <span><strong>Third-Party Audits First:</strong> Full points only for third-party audited certification. Self-reported claims earn partial credit at most.</span>
                 </li>
                 <li className="flex gap-3">
                   <CheckCircle className="w-5 h-5 text-red-500 shrink-0 mt-0.5" />
-                  <span><strong>No Partial Credit:</strong> If a brand can't prove it, we don't assume it. "Working towards" isn't the same as "Doing".</span>
+                  <span><strong>No Credit for Intent:</strong> If a brand can't prove it, we don't assume it. "Working towards" isn't the same as "Doing".</span>
                 </li>
                 <li className="flex gap-3">
                   <CheckCircle className="w-5 h-5 text-red-500 shrink-0 mt-0.5" />
@@ -101,7 +101,7 @@ export default function AboutPage() {
                   <h3 className="text-xl font-bold text-gray-900">Masters of "Buzz Pollination"</h3>
                 </div>
                 <p className="text-gray-600 leading-relaxed">
-                  Bumblebees vibrate at a specific frequency to dislodge hidden pollen other bees can't reach. Just as they go deeper, Hummlan’s "stern and fair" rating system cuts through greenwashing to uncover the absolute truth about a brand's sustainability.
+                  Bumblebees vibrate at a specific frequency to dislodge hidden pollen other bees can't reach. Just as they go deeper, Hummlan’s "stern and fair" rating system cuts through greenwashing to uncover what a brand's sustainability record actually is.
                 </p>
               </div>
 
