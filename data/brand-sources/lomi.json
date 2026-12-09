@@ -1,0 +1,83 @@
+{
+ "_meta": {
+  "brand": "lomi",
+  "accessed_date": "2026-12-09",
+  "method": "agent-browser (real Chromium, JS rendered). Every URL was opened and its rendered text read before the claim was written. No PDFs cited: the site's Bill S-211 forced-labour report, user manuals and study reports are PDFs and are not used as sources.",
+  "notes": [
+   "Lomi is the successor entry to Pela (removed from the catalog). Pela material is not cited anywhere here; the Pela history is taken from Lomi's own about page, which states the shared founder and company.",
+   "The climate claim of '90 lbs CO2e a year' is self-reported by the company, not independently verified; the supports text labels it as such."
+  ]
+ },
+ "lomi": [
+  {
+   "pillar": null,
+   "title": "Our Story",
+   "publisher": "Lomi",
+   "url": "https://lomi.com/pages/about-us",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The company's own history page traces Lomi to Pela: founder Jeremy Lang founded Pela in 2011 and sold 'the world's first compostable phone case', Pela HQ opened in Kelowna, BC in 2018 where a material-science team set out to tackle food waste and 'became the birthplace of the first concept of Lomi', and Lomi launched on Earth Day 2021. It states that 'more than 215,000 families' had taken up Lomi by 2025 and that 'Lomi users have prevented up to 17 million pounds of food waste from entering the landfill'. No emissions, energy or sourcing figure is given on this page.",
+   "is_primary": 1
+  },
+  {
+   "pillar": "climate",
+   "title": "Sustainability Strategy",
+   "publisher": "Lomi",
+   "url": "https://lomi.com/pages/sustainability",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The sustainability page states 'Even though Lomi is powered by electricity, you're still reducing your carbon footprint by an average of 90 lbs CO2e every year', attributes the efficiency to 'Smart Cycles' choosing the shortest runtime, and reports community impact of '146,929,639 pounds of food' kept out of landfill, including 'more than 54,306,000 pounds' in 2024. The page's own footnote says those figures are 'calculated using a robust combination of real-world data from Lomi 2 devices, customer interviews, and studies' - that is, company-calculated and not third-party verified. No grid mix, cycle count, baseline year or total corporate emissions figure is published, so the 90 lbs saving cannot be independently checked.",
+   "is_primary": 1
+  },
+  {
+   "pillar": "climate",
+   "title": "Lomi 3 Food Recycler - product specifications",
+   "publisher": "Lomi",
+   "url": "https://lomi.com/products/lomi-3-food-recycler",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The Lomi 3 product page publishes its electricity use per cycle: 'Express: 1 kWh', 'Grow: 1.1 kWh' and 'Cleaning Mode: 0.2 kWh', alongside a 3 litre capacity, '110V North American' voltage and 'Under 45 dB' noise level. This is a real per-cycle energy disclosure rather than a vague efficiency claim, but the page gives no embodied-carbon or lifetime figure for the device itself and no estimate of how many cycles a household runs, so the net climate effect still depends on the local grid and on what the scraps would otherwise have done.",
+   "is_primary": 0
+  },
+  {
+   "pillar": "circular",
+   "title": "Sustainability Strategy - end of life, packaging and output",
+   "publisher": "Lomi",
+   "url": "https://lomi.com/pages/sustainability",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The sustainability page describes end-of-life handling: 'we take Lomi's end of life journey seriously by refurbishing, upcycling, and donating Lomis to schools', with counters of '8,850+ Refurbished Lomis', '5,833+ Open Box Lomis sold' and '1,000+ Lomis donated to classrooms'. It claims 'zero waste packaging' printed with 'all-natural vegetable ink' using 'plant-based and compostable materials' that 'can be recycled or composted', and describes the machine's output as a soil amendment, 'Lomi Earth', that displaces synthetic fertiliser. No recycled-content percentage, device take-back scheme or material list is published.",
+   "is_primary": 1
+  },
+  {
+   "pillar": "circular",
+   "title": "What Can Go In Lomi",
+   "publisher": "Lomi",
+   "url": "https://lomi.com/pages/what-can-go-in-lomi",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The inputs page sets out what the machine will and will not process - fruit and vegetable scraps, meat and fish, coffee, eggs, plant trimmings and leftovers - with hard limits ('Limit any one fruit to 1 cup/cycle to avoid adding too much sugar', 'Limit any one root veg to 1 cup/cycle', 'Do not include hard shells, this can damage the grinders') and a warning to 'Only include tea bags that are certified compostable. Some tea bags include plastic mesh which will melt in the Lomi'. The checklist still carries a 'Lomi Approved Mode' column, although the FAQ says that mode has been removed, so the page is out of step with the current product.",
+   "is_primary": 0
+  },
+  {
+   "pillar": "pollution",
+   "title": "Lomi FAQs",
+   "publisher": "Lomi",
+   "url": "https://lomi.com/pages/faq",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The FAQ documents the consumable stream - 'Lomi 3 uses the same Filter Refills and LomiPods as our Lomi 1 and Lomi 2 models', with filters shipped as an annual membership - and states 'Consumable items (LomiPods, Lomi Filters, Blends) are non-returnable at this time'. It also records that 'Lomi Approved mode was removed... we no longer recommend adding bio-based plastics to your Lomi cycles', withdrawing an earlier input claim. The FAQ publishes nothing on the device's materials, plastics or chemical content, and nothing on what the heated cycle releases to indoor air; the only pollution-related claim anywhere on the site is odour control through a charcoal filter.",
+   "is_primary": 1
+  },
+  {
+   "pillar": "biodiversity",
+   "title": "Discover Lomi - recycling modes",
+   "publisher": "Lomi",
+   "url": "https://lomi.com/pages/discover",
+   "source_type": "company_report",
+   "published_date": null,
+   "supports": "The Discover page describes Grow mode as running 'longer at a lower temperature to preserve beneficial microbes and maximize soil health', and Express mode as handling food scraps 'plus any plant waste from your garden or lawn'. That soil-health benefit for its output is the site's whole biodiversity case: no biodiversity commitment, sourcing standard for the device or its packaging, land-use data or lifecycle assessment appears on any page we could read, and the third-party soil studies the company cites are summarised only in marketing language on its sustainability page.",
+   "is_primary": 0
+  }
+ ]
+}
