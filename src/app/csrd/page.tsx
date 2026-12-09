@@ -15,6 +15,7 @@ import {
   Users,
 } from 'lucide-react';
 import EvolvingPanel from '@/components/EvolvingPanel';
+import PageSources from '@/components/PageSources';
 import Timeline from '@/components/Timeline';
 
 export const metadata: Metadata = {
@@ -58,7 +59,7 @@ const whoReports = [
   {
     icon: Building2,
     title: 'Large companies (in scope)',
-    text: 'Any company meeting two of three tests: more than 250 employees, net turnover above €40 million, or balance-sheet assets above €20 million. This covers the vast majority of well-known brands — including big non-EU brands that sell into Europe once they pass the turnover thresholds.',
+    text: 'Any company meeting two of three tests: more than 250 employees, net turnover above €50 million, or balance-sheet assets above €25 million (the money thresholds were raised for financial years from 2024). This covers the vast majority of well-known brands — including big non-EU brands that sell into Europe once they pass the turnover thresholds.',
   },
   {
     icon: Briefcase,
@@ -68,7 +69,7 @@ const whoReports = [
   {
     icon: Store,
     title: 'Everyone else (out of scope)',
-    text: "Unlisted small and medium businesses — your local bakery, a 30-person soap maker — do not have to file CSRD reports. Roughly 99% of EU companies are SMEs and are deliberately left out. That said, big companies in scope must report what they find in their supply chains — so small suppliers can't just disappear from the picture. A small brand's sustainability story is still the brand's choice to tell, which is why Hummlan always weighs evidence quality, not just size.",
+    text: "Unlisted small and medium businesses — your local bakery, a 30-person soap maker — do not have to file CSRD reports. Ordinary small and medium businesses are deliberately left out. That said, big companies in scope must report what they find in their supply chains — so small suppliers can't just disappear from the picture. A small brand's sustainability story is still the brand's choice to tell, which is why Hummlan always weighs evidence quality, not just size.",
   },
 ];
 
@@ -168,11 +169,11 @@ const honestLimits = [
 const evolvingItems = [
   {
     label: 'Omnibus I (biggest unknown)',
-    text: 'in Feb 2025 the EU proposed narrowing CSRD to only the very largest companies (1,000+ employees). Parliament and Council reached political agreement on 9 December 2025, but the deal is not yet final law as we publish. If adopted, roughly the middle tier of companies would drop out — the top tier, and the disclosure principle, would remain.',
+    text: 'in February 2025 the EU proposed narrowing CSRD to only the very largest companies (those with more than 1,000 employees). Parliament and Council reached political agreement on 9 December 2025, but the deal is not yet final law as we publish. If adopted, roughly the middle tier of companies would drop out — the top tier, and the disclosure principle, would remain.',
   },
   {
     label: 'Simpler ESRS',
-    text: "the Commission adopted a “quick-fix” to the standards in July 2025 (so early reporters don't add workload), and adopted a bigger simplification of the ESRS in July 2026 — fewer datapoints, lighter materiality process. The simplified standards are landing as we write.",
+    text: "the Commission adopted a “quick-fix” delegated act to the standards on 11 July 2025 (so early reporters don't add workload), and on 3 July 2026 adopted two further delegated acts simplifying the ESRS — fewer datapoints, lighter materiality process. The simplified standards are landing as we write.",
   },
   {
     label: 'Assurance',
@@ -180,7 +181,7 @@ const evolvingItems = [
   },
   {
     label: 'Green Claims Directive',
-    text: 'a separate EU law (proposed March 2023) that would require environmental claims on products to be substantiated with recognised evidence is still in the legislative process — not yet adopted. Separately, the already-adopted consumer-protection rules (Directive (EU) 2024/825) ban unproven generic claims like “eco” or “green” and start applying in EU countries from 27 September 2026. The anti-greenwashing wave is arriving — in layers, and late.',
+    text: 'a separate EU law proposed in March 2023 that would require environmental claims on products to be substantiated with recognised evidence. It had not been adopted when we last checked, and we have not been able to confirm its current stage — so treat this line as unconfirmed. Separately, the already-adopted consumer-protection rules (Directive (EU) 2024/825) ban unproven generic claims like “eco” or “green” and start applying in EU countries from 27 September 2026. The anti-greenwashing wave is arriving — in layers, and late.',
   },
 ];
 
@@ -249,10 +250,7 @@ export default function CsrdPage() {
               reporting <strong>mandatory, standardised and comparable</strong> for large companies.
             </p>
             <p className="text-gray-600 leading-relaxed mb-4">
-              It replaces an older, weaker rule (the NFRD from 2014) that let around 11,700 big
-              companies report almost whatever they liked, in whatever format they liked. The new
-              rules are designed to reach approximately <strong>50,000 companies</strong> across the EU —
-              roughly four times as many — and to force them to follow the same reporting standards.
+              It replaces an older, weaker rule (the NFRD from 2014) that let big companies report almost whatever they liked, in whatever format they liked. The new rules reach far more companies than the old ones, and force them all to follow the same reporting standards.
             </p>
             <p className="text-gray-600 leading-relaxed">
               In plain English: if a company is big enough to matter, it now has to publish a regular,
@@ -509,6 +507,60 @@ export default function CsrdPage() {
               </Link>
             </div>
           </section>
+
+          <PageSources
+            intro="Every checkable claim above is backed by one of the sources below — the EU legislation on EUR-Lex and the European Commission's own pages. Each entry names the specific claim it supports."
+            sources={[
+              {
+                title: 'Directive (EU) 2022/2464 — Corporate Sustainability Reporting Directive (consolidated text as published)',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '14 December 2022',
+                url: 'https://eur-lex.europa.eu/eli/dir/2022/2464/oj/eng',
+                supports:
+                  'What CSRD is and when it applies: Article 1 amends Directive 2013/34/EU; Article 5(2) staggers reporting to financial years from 2024 (large public-interest entities with more than 500 employees), 2025 (all other large companies) and 2026 (listed SMEs); Article 40a covers non-EU groups with more than €150 million net turnover in the EU; Article 29d requires the single electronic reporting format (ESEF/XBRL markup, Delegated Regulation (EU) 2019/815); Article 34(1) and Article 26a set limited assurance first, with reasonable assurance standards due from the Commission by 1 October 2028; Article 3 sets the entry into force (20th day after publication).',
+              },
+              {
+                title: 'Directive (EU) 2025/794 — postponing sustainability reporting for certain companies ("stop-the-clock")',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '2025',
+                url: 'https://eur-lex.europa.eu/eli/dir/2025/794/oj/eng',
+                supports:
+                  'The two-year delay: the second and third waves now apply to financial years starting on or after 1 January 2027 and 1 January 2028 respectively (previously 2025 and 2026), which is why the second wave reports in 2028 and listed SMEs in 2029.',
+              },
+              {
+                title: 'Directive (EU) 2023/2775 — adjusting the size criteria for micro, small, medium-sized and large undertakings',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '17 October 2023',
+                url: 'https://eur-lex.europa.eu/eli/dir_del/2023/2775/oj/eng',
+                supports:
+                  'The current "large company" thresholds used to decide who is in scope: balance-sheet total €25 million and net turnover €50 million (with the 250-employee test unchanged), applied by Member States to financial years beginning on or after 1 January 2024.',
+              },
+              {
+                title: 'Commission Delegated Regulation (EU) 2023/2772 — the European Sustainability Reporting Standards (ESRS)',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '22 December 2023',
+                url: 'https://eur-lex.europa.eu/eli/reg_del/2023/2772/oj/eng',
+                supports:
+                  'The 12 ESRS and the topics listed on this page: ESRS 1 and 2 (general), E1–E5 (climate, pollution, water, biodiversity, circular economy), S1–S4 (own workforce, value-chain workers, affected communities, consumers) and G1 (business conduct) — including double materiality and value-chain reporting.',
+              },
+              {
+                title: 'Corporate sustainability reporting — European Commission policy page',
+                publisher: 'European Commission, DG FISMA',
+                publishedDate: 'last updated 12 November 2026',
+                url: 'https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en',
+                supports:
+                  'The status items in "What is changing right now": the first reports covered financial year 2024; the Omnibus proposal of 26 February 2025 would limit CSRD to companies with more than 1,000 employees, and Parliament and Council reached political agreement on 9 December 2025 — the Commission still lists that as a political agreement, not adopted law; the ESRS "quick-fix" delegated act was adopted 11 July 2025 and the two simplification delegated acts on 3 July 2026; the Commission opened a targeted consultation on the limited assurance standard on 12 November 2026.',
+              },
+              {
+                title: 'Directive (EU) 2024/825 — empowering consumers for the green transition',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '2024',
+                url: 'https://eur-lex.europa.eu/eli/dir/2024/825/oj/eng',
+                supports:
+                  'The consumer-protection half of the greenwashing story: it bans generic environmental claims such as "green" or "eco-friendly" unless recognised excellent environmental performance can be demonstrated, and Member States must apply it from 27 September 2026.',
+              },
+            ]}
+          />
         </div>
       </main>
 

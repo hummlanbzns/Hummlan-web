@@ -19,6 +19,7 @@ import {
   Waves,
 } from 'lucide-react';
 import EvolvingPanel from '@/components/EvolvingPanel';
+import PageSources from '@/components/PageSources';
 import MisconceptionCards from '@/components/MisconceptionCards';
 import NumberedConditions from '@/components/NumberedConditions';
 
@@ -172,11 +173,11 @@ const evolvingItems = [
   },
   {
     label: 'Criteria revision',
-    text: 'in March 2026 the Commission opened public feedback on revising the technical screening criteria, and asked EU supervisors for technical advice on the reporting rules — so the specific thresholds you read today may be updated within a couple of years. The six objectives aren’t changing; the fine print is.',
+    text: 'in March 2026 the Commission opened public feedback on revising the technical screening criteria and, earlier that month, asked the EU supervisors for technical advice on the reporting rules; on 26 November 2026 it adopted two delegated acts on making the criteria more usable — so the specific thresholds you read today may be updated within a couple of years. The six objectives aren’t changing; the fine print is.',
   },
   {
     label: 'Fund labels being redrawn',
-    text: 'the EU is replacing the current fund “Article 8/9” system with a simpler two-category approach under a revised SFDR — the Taxonomy link will remain, but the labels will change. We’ll update this page when the final rules land.',
+    text: 'the EU is reviewing the SFDR rules behind the current “Article 8/9” fund categories. We have not been able to confirm the current stage of that revision, so this page describes the labels as they stand today and does not guess at the outcome.',
   },
 ];
 
@@ -331,8 +332,7 @@ export default function EuTaxonomyPage() {
             </div>
             <p className="text-xs italic text-gray-500 mt-4">
               Reporting started in 2022 for the climate objectives and expanded in 2024 to all six.
-              More than a hundred economic activities now have detailed criteria — from cement to cloud
-              computing — and the list keeps growing.
+              The list of activities with detailed criteria keeps growing.
             </p>
           </section>
 
@@ -491,6 +491,52 @@ export default function EuTaxonomyPage() {
               </Link>
             </div>
           </section>
+
+          <PageSources
+            intro="Every checkable claim above is backed by one of the sources below — the EU legislation on EUR-Lex and the European Commission's own pages. Each entry names the specific claim it supports."
+            sources={[
+              {
+                title: 'Regulation (EU) 2020/852 — the EU Taxonomy Regulation',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '22 June 2020 (in force 12 July 2020)',
+                url: 'https://eur-lex.europa.eu/eli/reg/2020/852/oj/eng',
+                supports:
+                  'The core of this page: the classification system itself; Article 3 lists the four conditions an activity must meet (substantial contribution, do no significant harm, minimum safeguards, technical screening criteria); Article 9 lists the six environmental objectives; Article 18 defines the minimum safeguards as alignment with the OECD Guidelines for Multinational Enterprises, the UN Guiding Principles on Business and Human Rights and the eight fundamental ILO conventions; Articles 10–15 provide for the technical screening criteria in delegated acts.',
+              },
+              {
+                title: 'Commission Delegated Regulation (EU) 2021/2178 — disclosures under Article 8 of the Taxonomy Regulation',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '10 December 2021',
+                url: 'https://eur-lex.europa.eu/eli/reg_del/2021/2178/oj/eng',
+                supports:
+                  'Who reports what: companies publish the proportion of turnover, capex and opex that is Taxonomy-eligible and Taxonomy-aligned, with disclosure starting from 1 January 2022; the green asset ratio (GAR) that credit institutions must publish, set out in Annex V.',
+              },
+              {
+                title: 'Commission Delegated Regulation (EU) 2023/2486 — criteria for the other four environmental objectives',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '27 June 2023 (applies from 1 January 2024)',
+                url: 'https://eur-lex.europa.eu/eli/reg_del/2023/2486/oj/eng',
+                supports:
+                  'The reporting expansion from climate to all six objectives: technical screening criteria for water and marine resources, the circular economy, pollution prevention and control, and biodiversity and ecosystems, applying from 1 January 2024.',
+              },
+              {
+                title: 'Regulation (EU) 2019/2088 — Sustainable Finance Disclosure Regulation (SFDR)',
+                publisher: 'EUR-Lex, Official Journal of the EU',
+                publishedDate: '9 December 2019',
+                url: 'https://eur-lex.europa.eu/eli/reg/2019/2088/oj/eng',
+                supports:
+                  'The fund side: the Article 8 ("light green") and Article 9 ("dark green") product categories, and the duty of financial market participants to explain how and to what extent their products invest in Taxonomy-aligned activities.',
+              },
+              {
+                title: 'EU taxonomy for sustainable activities — European Commission policy page',
+                publisher: 'European Commission, DG FISMA',
+                publishedDate: 'last updated 2026',
+                url: 'https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en',
+                supports:
+                  'The dates and status items on this page: the Taxonomy Regulation entered into force on 12 July 2020; the first climate delegated act applies from January 2022 and the environmental delegated act from January 2024; a delegated act amending the disclosures, climate and environmental acts was adopted on 4 July 2025; the Omnibus simplification package followed on 26 February 2025; the Commission called for technical advice from the EU supervisory authorities on 4 March 2026, opened public feedback on revising the criteria on 17 March 2026, and adopted two delegated acts on making the criteria more usable on 26 November 2026.',
+              },
+            ]}
+          />
         </div>
       </main>
 
