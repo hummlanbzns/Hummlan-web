@@ -169,7 +169,7 @@ const honestLimits = [
 const evolvingItems = [
   {
     label: 'Omnibus I (biggest unknown)',
-    text: 'in February 2025 the EU proposed narrowing CSRD to only the very largest companies (those with more than 1,000 employees). Parliament and Council reached political agreement on 9 December 2025, but the deal is not yet final law as we publish. If adopted, roughly the middle tier of companies would drop out — the top tier, and the disclosure principle, would remain.',
+    text: 'in February 2025 the EU proposed narrowing CSRD to only the very largest companies — those with more than 1,000 employees and more than €450 million in turnover. Both tests must be met, so a large company below either threshold would fall out of scope. Parliament and Council reached political agreement on 9 December 2025, but the deal is not yet final law as we publish. If adopted, roughly the middle tier of companies would drop out — the top tier, and the disclosure principle, would remain.',
   },
   {
     label: 'Simpler ESRS',
@@ -549,7 +549,7 @@ export default function CsrdPage() {
                 publishedDate: 'last updated 12 November 2026',
                 url: 'https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en',
                 supports:
-                  'The status items in "What is changing right now": the first reports covered financial year 2024; the Omnibus proposal of 26 February 2025 would limit CSRD to companies with more than 1,000 employees, and Parliament and Council reached political agreement on 9 December 2025 — the Commission still lists that as a political agreement, not adopted law; the ESRS "quick-fix" delegated act was adopted 11 July 2025 and the two simplification delegated acts on 3 July 2026; the Commission opened a targeted consultation on the limited assurance standard on 12 November 2026.',
+                  'The status items in "What is changing right now": the first reports covered financial year 2024; the Omnibus proposal of 26 February 2025 would limit CSRD to companies with more than 1,000 employees and more than €450 million in turnover, and Parliament and Council reached political agreement on 9 December 2025 — the Commission still lists that as a political agreement, not adopted law; the ESRS "quick-fix" delegated act was adopted 11 July 2025 and the two simplification delegated acts on 3 July 2026; the Commission opened a targeted consultation on the limited assurance standard on 12 November 2026.',
               },
               {
                 title: 'Directive (EU) 2024/825 — empowering consumers for the green transition',
